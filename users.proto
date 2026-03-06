@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+import "google/protobuf/struct.proto";
+
+package users;
+
+service UserService {
+  rpc GetSummarizedDepartments (GetSummarizedDepartmentsRequest) returns (google.protobuf.Struct);
+}
+
+message GetSummarizedDepartmentsRequest {
+  int32 limit = 1;
+  int32 skip = 2;
+}
